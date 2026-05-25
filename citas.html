@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Oasis Dental - Citas</title>
+    <style>
+        body { font-family: Arial, sans-serif; background-color: #e0f2f1; margin: 20px; }
+        header { background-color: #008080; color: white; text-align: center; padding: 20px; }
+        .logo { width: 150px; background-color: white; padding: 5px; }
+        nav { background-color: #333; text-align: center; padding: 10px; }
+        nav a { color: white; text-decoration: none; padding: 10px 20px; font-weight: bold; }
+        nav a:hover { background-color: #555; }
+        .contenido { background-color: white; padding: 20px; margin-top: 15px; border: 1px solid #ccc; }
+        
+        table { width: 100%; border-collapse: collapse; margin-top: 15px; }
+        th, td { border: 1px solid #000; padding: 8px; text-align: left; }
+        th { background-color: #008080; color: white; }
+        tr:nth-child(even) { background-color: #f9f9f9; }
+        
+        footer { background-color: #222; color: white; text-align: center; padding: 15px; margin-top: 20px; font-size: 14px; }
+    </style>
+</head>
+<body>
+
+    <header>
+        <img src="logo.png" alt="Logo" class="logo"><br>
+        <h1>Oasis Dental</h1>
+        <p>Panel de Control de Citas Médicas</p>
+    </header>
+
+    <nav>
+        <a href="index.html">Inicio</a> |
+        <a href="historial.html">Historial</a> |
+        <a href="consulta.html">Consulta</a> |
+        <a href="citas.html">Control de Citas</a> |
+        <a href="pacientes.html">Pacientes</a>
+    </nav>
+
+    <div class="contenido">
+        <h2>Agenda General de Citas</h2>
+        <p>Registro local de los pacientes actuales de la clinica:</p>
+
+        <table border="1">
+            <thead>
+                <tr>
+                    <th>_id</th>
+                    <th>Nombre</th>
+                    <th>Prox_cita</th>
+                    <th>Motivo</th>
+                    <th>Recordatorio</th>
+                    <th>Est_cita</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>69a665f63ce0c6689</td>
+                    <td>Ana Lopez</td>
+                    <td>15/02-10:00</td>
+                    <td>Obturacion con resina</td>
+                    <td>Si, por WhatsApp</td>
+                    <td>Confirmado</td>
+                </tr>
+                <tr>
+                    <td>69a665f63ce0c6689</td>
+                    <td>Roberto Diaz</td>
+                    <td>20/02-16:00</td>
+                    <td>Revision de protesis</td>
+                    <td>No</td>
+                    <td>Por confirmar</td>
+                </tr>
+                <tr>
+                    <td>69a665f63ce0c6689</td>
+                    <td>Sofia Martinez</td>
+                    <td>22/02-11:00</td>
+                    <td>Ajuste de brackets</td>
+                    <td>Si, por WhatsApp</td>
+                    <td>Confirmado</td>
+                </tr>
+                <tr>
+                    <td>69a665f63ce0c6689</td>
+                    <td>Carlos Slim</td>
+                    <td>25/02-12:00</td>
+                    <td>Entrega de guarda</td>
+                    <td>Si, por WhatsApp</td>
+                    <td>Confirmado</td>
+                </tr>
+                <tr>
+                    <td>69a665f63ce0c6689</td>
+                    <td>Valeria Vargas</td>
+                    <td>01/03-09:00</td>
+                    <td>Cirugia molar</td>
+                    <td>Si, por WhatsApp</td>
+                    <td>Confirmado</td>
+                </tr>
+                <tr>
+                    <td>69a665f63ce0c6689</td>
+                    <td>Jorge Ramos</td>
+                    <td>12/02-17:00</td>
+                    <td>Apertura de endodoncia</td>
+                    <td>Si, SMS</td>
+                    <td style="color: orange; font-weight: bold;">Urgente hoy</td>
+                </tr>
+                <tr>
+                    <td>69a665f63ce0c6689</td>
+                    <td>Lucia Fernandez</td>
+                    <td>14/02-11:00</td>
+                    <td>Control post blanqueo</td>
+                    <td>No</td>
+                    <td>Pendiente</td>
+                </tr>
+                <tr>
+                    <td>69a665f63ce0c6689</td>
+                    <td>Fernando Soto</td>
+                    <td>05/03-10:30</td>
+                    <td>Preparacion de carilla</td>
+                    <td>Si, por WhatsApp</td>
+                    <td>Confirmado</td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+
+    <footer>
+        <p>Nombre Completo: Perez Linares Valentin | No. de Control: 0619</p>
+        <p>Grupo: 4°I | Especialidad: Programacion</p>
+    </footer>
+
+</body>
+</html>

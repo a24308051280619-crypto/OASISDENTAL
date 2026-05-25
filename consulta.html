@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Oasis Dental - Consulta</title>
+    <style>
+        body { font-family: Arial, sans-serif; background-color: #e0f2f1; margin: 20px; }
+        header { background-color: #008080; color: white; text-align: center; padding: 20px; }
+        .logo { width: 150px; background-color: white; padding: 5px; }
+        nav { background-color: #333; text-align: center; padding: 10px; }
+        nav a { color: white; text-decoration: none; padding: 10px 20px; font-weight: bold; }
+        nav a:hover { background-color: #555; }
+        .contenido { background-color: white; padding: 20px; margin-top: 15px; border: 1px solid #ccc; }
+        
+        table { width: 100%; border-collapse: collapse; margin-top: 15px; }
+        th, td { border: 1px solid #000; padding: 8px; text-align: left; }
+        th { background-color: #008080; color: white; }
+        tr:nth-child(even) { background-color: #f9f9f9; }
+        
+        footer { background-color: #222; color: white; text-align: center; padding: 15px; margin-top: 20px; font-size: 14px; }
+    </style>
+</head>
+<body>
+
+    <header>
+        <img src="logo.png" alt="Logo" class="logo"><br>
+        <h1>Oasis Dental</h1>
+        <p>Control de Consultas Clínicas</p>
+    </header>
+
+    <nav>
+        <a href="index.html">Inicio</a> |
+        <a href="historial.html">Historial</a> |
+        <a href="consulta.html">Consulta</a> |
+        <a href="citas.html">Control de Citas</a> |
+        <a href="pacientes.html">Pacientes</a>
+    </nav>
+
+    <div class="contenido">
+        <h2>Listado General de Consultas y Diagnosticos</h2>
+        <p>Datos obtenidos de la base de datos:</p>
+
+        <table border="1">
+            <thead>
+                <tr>
+                    <th>_id</th>
+                    <th>Nombre</th>
+                    <th>Hallazgo_p</th>
+                    <th>Tratamiento</th>
+                    <th>Estado_t</th>
+                    <th>Prox_revision</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>69a6f45bbfd73c72e</td>
+                    <td>Ana Lopez</td>
+                    <td>Caries en 16 y 17</td>
+                    <td>Resinas Compuestas</td>
+                    <td>En curso</td>
+                    <td>7 dias</td>
+                </tr>
+                <tr>
+                    <td>69a6f45bbfd73c72e</td>
+                    <td>Juan Hernandez</td>
+                    <td>Enfermedad Periodontal</td>
+                    <td>Curetaje y limpieza profunda</td>
+                    <td>Pendiente</td>
+                    <td>NULL</td>
+                </tr>
+                <tr>
+                    <td>69a6f45bbfd73c72e</td>
+                    <td>Elena Torres</td>
+                    <td>Ausencia de 36 y 46</td>
+                    <td>Implantes dentales</td>
+                    <td>Fase de Diagnostico</td>
+                    <td>NULL</td>
+                </tr>
+                <tr>
+                    <td>69a6f45bbfd73c72e</td>
+                    <td>Roberto Diaz</td>
+                    <td>Protesis total desajustada</td>
+                    <td>Rebase de protesis</td>
+                    <td>Finalizado</td>
+                    <td>NULL</td>
+                </tr>
+                <tr>
+                    <td>69a6f45bbfd73c72e</td>
+                    <td>Sofia Martinez</td>
+                    <td>Molocusion Clase II</td>
+                    <td>Ortodoncia interceptiva</td>
+                    <td>En espera</td>
+                    <td>NULL</td>
+                </tr>
+                <tr>
+                    <td>69a6f45bbfd73c72e</td>
+                    <td>Carlos Slim</td>
+                    <td>Desgaste Fisiologico</td>
+                    <td>Guardas Oclusales</td>
+                    <td>En espera</td>
+                    <td>NULL</td>
+                </tr>
+                <tr>
+                    <td>69a6f45bbfd73c72e</td>
+                    <td>Valeria Vega</td>
+                    <td>Terceros molares impactados</td>
+                    <td>Cirugia de extraccion (x4)</td>
+                    <td>Programado</td>
+                    <td>NULL</td>
+                </tr>
+                <tr>
+                    <td>69a6f45bbfd73c72e</td>
+                    <td>Jorge Ramos</td>
+                    <td>Pulpitis irreversible en 24</td>
+                    <td>Endodoncia y Corona</td>
+                    <td style="color: red; font-weight: bold;">Urgencia</td>
+                    <td>NULL</td>
+                </tr>
+                <tr>
+                    <td>69a6f45bbfd73c72e</td>
+                    <td>Lucia Fernandez</td>
+                    <td>Tincion por cafe/ tabaco</td>
+                    <td>Blanqueamiento dental</td>
+                    <td>Finalizado</td>
+                    <td>NULL</td>
+                </tr>
+                <tr>
+                    <td>69a6f45bbfd73c72e</td>
+                    <td>Fernando Soto</td>
+                    <td>Fractura en 11</td>
+                    <td>Carilla Porcelana</td>
+                    <td>En curso</td>
+                    <td>7 dias</td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+
+    <footer>
+        <p>Nombre Completo: Perez Linares Valentin | No. de Control: 0619</p>
+        <p>Grupo: 4°I | Especialidad: Programacion</p>
+    </footer>
+
+</body>
+</html>

@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Oasis Dental - Pacientes</title>
+    <style>
+        body { font-family: Arial, sans-serif; background-color: #e0f2f1; margin: 20px; }
+        header { background-color: #008080; color: white; text-align: center; padding: 20px; }
+        .logo { width: 150px; background-color: white; padding: 5px; }
+        nav { background-color: #333; text-align: center; padding: 10px; }
+        nav a { color: white; text-decoration: none; padding: 10px 20px; font-weight: bold; }
+        nav a:hover { background-color: #555; }
+        .contenido { background-color: white; padding: 20px; margin-top: 15px; border: 1px solid #ccc; }
+        
+        /* Contenedor simple para que la tabla gigante no rompa la pantalla */
+        .tabla-scroll { overflow-x: scroll; }
+        table { width: 100%; border-collapse: collapse; margin-top: 15px; }
+        th, td { border: 1px solid #000; padding: 8px; text-align: left; white-space: nowrap; }
+        th { background-color: #008080; color: white; }
+        tr:nth-child(even) { background-color: #f9f9f9; }
+        
+        footer { background-color: #222; color: white; text-align: center; padding: 15px; margin-top: 20px; font-size: 14px; }
+    </style>
+</head>
+<body>
+
+    <header>
+        <img src="logo.png" alt="Logo" class="logo"><br>
+        <h1>Oasis Dental</h1>
+        <p>Directorio General de Pacientes Registrados</p>
+    </header>
+
+    <nav>
+        <a href="index.html">Inicio</a> |
+        <a href="historial.html">Historial</a> |
+        <a href="consulta.html">Consulta</a> |
+        <a href="citas.html">Control de Citas</a> |
+        <a href="pacientes.html">Pacientes</a>
+    </nav>
+
+    <div class="contenido">
+        <h2>Modulo de Pacientes (Base de Datos)</h2>
+        <p>Informacion de los alumnos y clientes registrados:</p>
+
+        <div class="tabla-scroll">
+            <table border="1">
+                <thead>
+                    <tr>
+                        <th>_id</th>
+                        <th>Nombre</th>
+                        <th>Género</th>
+                        <th>CURP</th>
+                        <th>Fecha Nac.</th>
+                        <th>Teléfono</th>
+                        <th>Contacto Emerg.</th>
+                        <th>Email</th>
+                        <th>Tipo Sangre</th>
+                        <th>Ocupación</th>
+                        <th>Edad</th>
+                        <th>Donante Univ.</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>69a664345122a5da</td>
+                        <td>Ana Sofia Lopez Ruiz</td>
+                        <td>Femenino</td>
+                        <td>LORA900101HDF</td>
+                        <td>01/01/1990</td>
+                        <td>555-010-2030</td>
+                        <td>555-089-4070</td>
+                        <td>ana.lopez@email.com</td>
+                        <td>A+</td>
+                        <td>Arquitecto</td>
+                        <td>36</td>
+                        <td>NULL</td>
+                    </tr>
+                    <tr>
+                        <td>69a664345122a5da</td>
+                        <td>Juan Carlos Hernandez</td>
+                        <td>Masculino</td>
+                        <td>MEJC750515HDF</td>
+                        <td>15/05/1975</td>
+                        <td>555-021-3456</td>
+                        <td>555-756-8109</td>
+                        <td>jc.hernandez@work.com</td>
+                        <td>O-</td>
+                        <td>Contador</td>
+                        <td>51</td>
+                        <td>Sí</td>
+                    </tr>
+                    <tr>
+                        <td>69a664345122a5da</td>
+                        <td>Valeria Vega Luna</td>
+                        <td>Femenino</td>
+                        <td>VELV951211MDF</td>
+                        <td>12/12/1995</td>
+                        <td>555-005-2161</td>
+                        <td>555-006-4075</td>
+                        <td>v.vega@agencia.com</td>
+                        <td>O+</td>
+                        <td>Diseñadora</td>
+                        <td>31</td>
+                        <td>NULL</td>
+                    </tr>
+                    <tr>
+                        <td>69a664345122a5da</td>
+                        <td>Jorge Luis Ramos</td>
+                        <td>Masculino</td>
+                        <td>RALJ880605HDF</td>
+                        <td>05/06/1988</td>
+                        <td>555-050-8706</td>
+                        <td>Ninguno</td>
+                        <td>JLR@gmail.com</td>
+                        <td>A-</td>
+                        <td>Contador</td>
+                        <td>38</td>
+                        <td>NULL</td>
+                    </tr>
+                    <tr>
+                        <td>69a664345122a5da</td>
+                        <td>Sofia Martinez</td>
+                        <td>Femenino</td>
+                        <td>MANS150825MDF</td>
+                        <td>25/08/2015</td>
+                        <td>Menor de edad</td>
+                        <td>555-054-6789</td>
+                        <td>NULL</td>
+                        <td>A+</td>
+                        <td>Estudiante</td>
+                        <td>11</td>
+                        <td>NULL</td>
+                    </tr>
+                    <tr>
+                        <td>69a664345122a5da</td>
+                        <td>Carlos Slim Helu</td>
+                        <td>Masculino</td>
+                        <td>SLMC400128HDF</td>
+                        <td>28/01/1940</td>
+                        <td>555-065-7890</td>
+                        <td>555-087-0010</td>
+                        <td>crlos@gmail.com</td>
+                        <td>O-</td>
+                        <td>Empresario</td>
+                        <td>86</td>
+                        <td>Sí</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </div>
+
+    <footer>
+        <p>Nombre Completo: Perez Linares Valentin | No. de Control: 0619</p>
+        <p>Grupo: 4°I | Especialidad: Programacion</p>
+    </footer>
+
+</body>
+</html>
